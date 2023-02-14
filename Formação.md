@@ -12,6 +12,8 @@
 [HOW TO | CLONE DE AMBIENTES NO T-CLOUD [#TOTVSCLOUD]](https://www.youtube.com/hashtag/totvscloud)
 [HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) <br>
 
+Associado a [GST-TOTVS](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cloud) <br>
+
 **Outros**
 
 [Central de Relacionamento TOTVS ](https://totvscst.zendesk.com/hc/pt-br/#home) <br>
