@@ -13,6 +13,7 @@
 [How To | Gerenciamento de usuários pelo administrador](https://www.youtube.com/watch?v=wthRWr5skXA) <br>
 [HOW TO | CLONE DE AMBIENTES NO T-CLOUD [#TOTVSCLOUD]](https://www.youtube.com/hashtag/totvscloud)
 [HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) <br>
+[HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) br>
 
 Associado a [GST-TOTVS](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cloud) <br>
 
