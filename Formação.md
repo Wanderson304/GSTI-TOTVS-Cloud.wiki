@@ -19,5 +19,6 @@ Associado a [GST-TOTVS](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cl
 **Outros**
 
 [Central de Relacionamento TOTVS ](https://totvscst.zendesk.com/hc/pt-br/#home) <br>
+[HOW TO | JANELA DE MANUTENÇÃO NO T-CLOUD](https://www.youtube.com/hashtag/totvscloud) <br>
 
 
