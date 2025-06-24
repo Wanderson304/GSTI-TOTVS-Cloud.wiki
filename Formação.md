@@ -17,7 +17,10 @@
 [HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) <br>
 [HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) <br>
 
-Associado a [GST-TOTVS](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cloud) <br>
+[Curso – Usando o TCloud](https://terminaldeinformacao.com/2024/02/09/curso-usando-o-tcloud/) <br>
+[Curso - T-Cloud](https://academy.fluig.com/mod/pagetexto/view.php?id=1263&forceview=1) <br.
+
+Associado a [GST-TOTVS - Academy](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cloud) <br>
 
 **Outros**
 
