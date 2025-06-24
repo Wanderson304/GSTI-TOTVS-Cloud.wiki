@@ -8,8 +8,8 @@
 [Doc Central do Cliente](https://centraldeatendimento.totvs.com/hc/pt-br/categories/115001506247-TOTVS-Cloud) <br>
 
 [T-Cloud - Apresentação Comercial](https://www.youtube.com/watch?v=JhRzm3kF728) - OK <br>
-[TCLOUD - AULA 1](https://www.youtube.com/watch?v=ojbYxdGqST0) - ... <br>
-[TCLOUD - AULA 2](https://www.youtube.com/watch?v=d8UxABm8Dkg) <br>
+[TCLOUD - AULA 1](https://www.youtube.com/watch?v=ojbYxdGqST0) - OK <br>
+[TCLOUD - AULA 2](https://www.youtube.com/watch?v=d8UxABm8Dkg) - ... <br>
 
 [T-Cloud em 1 Minuto](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) <br>
 [HOW TO - TOTVS Cloud](https://www.youtube.com/playlist?list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) <br>
