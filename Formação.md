@@ -6,6 +6,8 @@
 [Doc Administração e Financeiro](https://totvscst.zendesk.com/hc/pt-br/categories/115001937708-Administrativo-e-Financeiro)<br>
 [Doc Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) - [[Foco]]<br>
 
+[T-Cloud - Apresentação Comercial](https://www.youtube.com/watch?v=JhRzm3kF728) <br>
+
 [T-Cloud em 1 Minuto](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) <br>
 [HOW TO - TOTVS Cloud](https://www.youtube.com/playlist?list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) <br>
 [Webinar TOTVS | T-Cloud: Mais autonomia e eficiência na gestão do ERP Protheus](https://www.youtube.com/watch?v=ABq8UXgZfr4) <br>
