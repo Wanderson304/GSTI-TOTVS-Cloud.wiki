@@ -6,3 +6,4 @@ PRC-02 - [Configurar máquina e fazer Backup](https://academy.fluig.com/mod/page
 PRC-03 - [Aplicando uma patch](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/k45o5g0o7l) <br>
 PRC-04 - [Clonagem de Ambiente (atualizar base de testes com produção)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/m7Yv0g3zO6?source=CLASS_MODULES_LIST) <br>
 PRC-05 - [promovendo e voltando um ambiente (RPO)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/ROxpzYqgOD?source=CLASS_MODULES_LIST) <br>
+PRC-06 - [Executando queries no Banco de Dados](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/kOXBzgR5eW?source=CLASS_MODULES_LIST) <br>
