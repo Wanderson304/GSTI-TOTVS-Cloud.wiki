@@ -1,5 +1,6 @@
 **Procedimentos**
 
+PRC-00 - [Parando serviços e iniciando serviços](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/Z72zP2pQ7N?source=CLASS_MODULES_LIST) <br>
 PRC-01 - [Criando um novo ambiente IaaS no T-Cloud](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1274) <br>
 PRC-02 - [Configurar máquina e fazer Backup](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1275&forceview=1) <br>
 PRC-03 - [Aplicando uma patch](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/k45o5g0o7l) <br>
