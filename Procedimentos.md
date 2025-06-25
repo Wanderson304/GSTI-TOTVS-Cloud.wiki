@@ -2,3 +2,5 @@
 
 PRC-01 - [Criando um novo ambiente IaaS no T-Cloud](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1274) <br>
 PRC-02 - [Configurar máquina e fazer Backup](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1275&forceview=1) <br>
+PRC-03 - [Aplicando uma patch](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/k45o5g0o7l) <br>
+PRC-04 - [Clonagem de Ambiente (atualizar base de testes com produção)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/m7Yv0g3zO6?source=CLASS_MODULES_LIST) <br>
