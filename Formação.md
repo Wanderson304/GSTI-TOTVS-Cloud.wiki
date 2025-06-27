@@ -5,6 +5,7 @@
 [TCLOUD - AULA 2](https://www.youtube.com/watch?v=d8UxABm8Dkg) - OK <br>
 [Curso – Usando o TCloud](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/3eaMDwyDeg) - OK <br>
 [Janela de Manutenção e Outras Funcionalidades](https://www.youtube.com/watch?v=7QoZcj8Ki98) - OK <br>
+[Configurações Gerais](https://www.youtube.com/watch?v=Ot4ipP7EBio) <br>
 
 [T-Cloud em 1 Minuto](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) - ... <br>
 [HOW TO - TOTVS Cloud](https://www.youtube.com/playlist?list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) <br>
