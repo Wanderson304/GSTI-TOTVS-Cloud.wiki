@@ -8,7 +8,7 @@
 [Configurações Gerais](https://www.youtube.com/watch?v=Ot4ipP7EBio) - OK <br>
 
 [T-Cloud em 1 Minuto](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) - OK <br>
-[HOW TO - TOTVS Cloud](https://www.youtube.com/playlist?list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) - ... <br>
+[HOW TO - TOTVS Cloud](https://www.youtube.com/playlist?list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) - [[BASE]] - ... <br>
 [Webinar TOTVS | T-Cloud: Mais autonomia e eficiência na gestão do ERP Protheus](https://www.youtube.com/watch?v=ABq8UXgZfr4) <br>
 [Série T-Cloud](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) <br>
 [Webinar TOTVS | Conheça a plataforma T-Cloud com foco nas soluções TAF e TSS](https://www.youtube.com/watch?v=poNo4FSaNpQ) <br>
