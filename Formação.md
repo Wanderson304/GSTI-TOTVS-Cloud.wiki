@@ -8,9 +8,10 @@
 [Configurações Gerais](https://www.youtube.com/watch?v=Ot4ipP7EBio) - OK <br>
 
 [T-Cloud em 1 Minuto](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) - OK <br>
-[Webinar TOTVS | T-Cloud: Mais autonomia e eficiência na gestão do ERP Protheus](https://www.youtube.com/watch?v=ABq8UXgZfr4) <br>
-[Série T-Cloud](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) <br>
+[Webinar TOTVS | T-Cloud: Mais autonomia e eficiência na gestão do ERP Protheus](https://www.youtube.com/watch?v=ABq8UXgZfr4) - ... <br>
 [Webinar TOTVS | Conheça a plataforma T-Cloud com foco nas soluções TAF e TSS](https://www.youtube.com/watch?v=poNo4FSaNpQ) <br>
+[Série T-Cloud](https://www.youtube.com/watch?v=JvvVyNZ5C98&list=PLXa8l0dq5zRlsWwBuhEQTOS9vemGwRE8q) <br>
+
 [HOW TO | GESTÃO DE USUÁRIOS NO T-CLOUD](https://www.youtube.com/watch?v=VAgu7juNdec) <br>
 [How To | Gerenciamento de usuários pelo administrador](https://www.youtube.com/watch?v=wthRWr5skXA) <br>
 [HOW TO | CLONE DE AMBIENTES NO T-CLOUD [#TOTVSCLOUD]](https://www.youtube.com/hashtag/totvscloud)
