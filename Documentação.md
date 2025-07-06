@@ -8,3 +8,12 @@
 [Doc T-Cloud Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
 [Doc Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) - [[Foco]]<br>
 
+**Documentação Avançada**
+
+[Doc Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
+[Doc Portal T-Cloud](https://tdn.totvs.com/display/GCT/Portal+TCloud) <br>
+
+[Doc T-Cloud Protheus](https://tdn.totvs.com/display/GCT/TCloud+Protheus) <br>
+[Doc T-Cloud RM](https://tdn.totvs.com/display/GCT/TCloud+RM) <br>
+[Doc T-Cloud Outros serviços (Muito Importante)](https://tdn.totvs.com/display/GCT/Listas+de+arquivos) <br>
+
