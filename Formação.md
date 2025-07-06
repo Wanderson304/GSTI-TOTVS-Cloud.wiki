@@ -31,6 +31,9 @@
 [Doc T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
 [Doc Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
 [Doc Linha RM](https://centraldeatendimento.totvs.com/hc/pt-br/articles/31481141293335-CLOUD-RM-Visualizar-TOTVS-ID) <br>
+[Doc Linha Winthor](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10981591379607-Cloud-Linha-Winthor-Evento-Comercial-Migra%C3%A7%C3%A3o-de-bin%C3%A1rios) <br>
+[Doc TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26619164451991-CLOUD-TAF-A%C3%A7%C3%A3o-Agendada-Janela-de-Manuten%C3%A7%C3%A3o-TCLOUD) <br>
+
 
 Associado a [GST-TOTVS](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cloud) <br>
 
