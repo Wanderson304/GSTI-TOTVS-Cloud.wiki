@@ -1,4 +1,4 @@
-**Documentação**
+**Documentação - KCS**
 
 [Doc Politicas de serviços gerênciados](https://tdn.totvs.com/display/public/CSP/Cloud) <br>
 [Doc T-cloud Geral - Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
@@ -8,7 +8,7 @@
 [Doc T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
 [Doc Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
 
-**Documentações e arquivos avançados**
+**Documentações**
 
 [Doc Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
 [Doc Portal T-Cloud](https://tdn.totvs.com/display/GCT/Portal+TCloud) <br>
