@@ -1,7 +1,6 @@
 **Documentação**
 
 [Doc Politicas de serviços gerênciados](https://tdn.totvs.com/display/public/CSP/Cloud) <br>
-
 [Doc T-cloud Geral - Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
 [Doc Central do Cliente](https://centraldeatendimento.totvs.com/hc/pt-br/categories/115001506247-TOTVS-Cloud) <br>
 
