@@ -9,6 +9,10 @@
 
 **Documentação - KCS** - [[Doc mais atual]]
 
+[Doc Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) <br>
+[Doc T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
+[Formação Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes) <br>
+
 [Doc Politicas de serviços gerênciados](https://tdn.totvs.com/display/public/CSP/Cloud) <br>
 [Doc T-cloud Geral - Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
 [Doc Central do Cliente](https://centraldeatendimento.totvs.com/hc/pt-br/categories/115001506247-TOTVS-Cloud) <br>
