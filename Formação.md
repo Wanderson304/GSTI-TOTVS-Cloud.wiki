@@ -29,15 +29,15 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 
 [[Doc mais atual]] - KCS
 
-[Doc Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) <br>
-[Doc T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
-[Formação Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes) <br>
+[KCS - Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) <br>
+[KCS - T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
+[KCS - Formação Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes) <br>
 
-[Doc Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
-[Doc Linha RM](https://centraldeatendimento.totvs.com/hc/pt-br/articles/31481141293335-CLOUD-RM-Visualizar-TOTVS-ID) <br>
-[Doc Linha Winthor](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10981591379607-Cloud-Linha-Winthor-Evento-Comercial-Migra%C3%A7%C3%A3o-de-bin%C3%A1rios) <br>
-[Doc TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26619164451991-CLOUD-TAF-A%C3%A7%C3%A3o-Agendada-Janela-de-Manuten%C3%A7%C3%A3o-TCLOUD) <br>
-[Formação Migração](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Migra%C3%A7%C3%A3o) <br>
+[KCS - Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
+[KCS - Linha RM](https://centraldeatendimento.totvs.com/hc/pt-br/articles/31481141293335-CLOUD-RM-Visualizar-TOTVS-ID) <br>
+[KCS - Linha Winthor](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10981591379607-Cloud-Linha-Winthor-Evento-Comercial-Migra%C3%A7%C3%A3o-de-bin%C3%A1rios) <br>
+[KCS - TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26619164451991-CLOUD-TAF-A%C3%A7%C3%A3o-Agendada-Janela-de-Manuten%C3%A7%C3%A3o-TCLOUD) <br>
+[KCS - Formação Migração](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Migra%C3%A7%C3%A3o) <br>
 
 **Outros**
 
