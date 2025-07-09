@@ -39,8 +39,6 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 [Doc TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26619164451991-CLOUD-TAF-A%C3%A7%C3%A3o-Agendada-Janela-de-Manuten%C3%A7%C3%A3o-TCLOUD) <br>
 [Formação Migração](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Migra%C3%A7%C3%A3o) <br>
 
-Associado a [GST-TOTVS](https://github.com/Wanderson304/GSTI-TOTVS/wiki/TOTVS-Cloud) <br>
-
 **Outros**
 
 [Central de Relacionamento TOTVS ](https://totvscst.zendesk.com/hc/pt-br/#home) <br>
