@@ -16,9 +16,8 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 
 [HOW TO | GESTÃO DE USUÁRIOS NO T-CLOUD](https://www.youtube.com/watch?v=VAgu7juNdec) - OK <br>
 [How To | Gerenciamento de usuários pelo administrador](https://www.youtube.com/watch?v=wthRWr5skXA) OK <br>
-[HOW TO | CLONE DE AMBIENTES NO T-CLOUD [#TOTVSCLOUD]](https://www.youtube.com/watch?v=gTUkRhsi-0c) - OK <BR>
-[HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) <br>
-[HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) <br>
+[HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) - OK<br>
+[HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) - OK <br>
 [Curso - T-Cloud - Academy](https://academy.fluig.com/mod/pagetexto/view.php?id=1263&forceview=1) - OK <br>
 
 [Doc Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
