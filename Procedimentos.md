@@ -1,5 +1,7 @@
 **Procedimentos**
 
+Para mais procedimentos veja a documentação do [Totvs Cloud](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Documenta%C3%A7%C3%A3o) <br>
+
 PRC-00 - [HOW TO - TOTVS Cloud](https://www.youtube.com/playlist?list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) <br>
 PRC-00 - [Parando serviços e iniciando serviços](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/Z72zP2pQ7N?source=CLASS_MODULES_LIST) <br>
 PRC-01 - [Criando um novo ambiente IaaS no T-Cloud](https://academy.fluig.com/mod/pagevideotranscricao/view.php?id=1274) <br>
