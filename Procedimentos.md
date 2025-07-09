@@ -15,3 +15,4 @@ PRC-07 - [How To | Gerenciamento de usuários pelo administrador](https://www.yo
 PRC-08 - [HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) - OK<br>
 PRC-09 - [HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) - OK <br>
 PRC-10 - [Curso - T-Cloud - Academy](https://academy.fluig.com/mod/pagetexto/view.php?id=1263&forceview=1) - OK <br>
+PRC-20 - [Atualizar Ambiente](https://www.youtube.com/watch?v=Wkgw6Yzm6vQ) <br>
