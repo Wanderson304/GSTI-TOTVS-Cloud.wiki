@@ -13,8 +13,7 @@
 [Doc Base de conhecimento CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/categories/115001506247-TOTVS-Cloud) <br>
 [Doc Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) - [[TOP]] <br>
 [Doc Base de conhecimento IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) - [[TOP]]  <br>
+[Doc Base de conhecimento Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
 
-[Doc T-Cloud Base de conhecimento (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/categories/115001506247-TOTVS-Cloud) <br>
-[Doc T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
-[Doc Linha Protheus Base de conhecimento](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
+
 
