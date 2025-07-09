@@ -27,7 +27,7 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 [Doc T-Cloud RM](https://tdn.totvs.com/display/GCT/TCloud+RM) <br>
 [Doc T-Cloud Outros serviços (Muito Importante)](https://tdn.totvs.com/display/GCT/Listas+de+arquivos) <br>
 
-[[Doc mais atual]]
+[[Doc mais atual]] - KCS
 
 [Doc Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) <br>
 [Doc T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
