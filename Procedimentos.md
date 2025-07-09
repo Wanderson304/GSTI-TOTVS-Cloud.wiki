@@ -8,3 +8,8 @@ PRC-03 - [Aplicando uma patch](https://hotmart.com/pt-BR/club/tipremium/products
 PRC-04 - [Clonagem de Ambiente (atualizar base de testes com produção)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/m7Yv0g3zO6?source=CLASS_MODULES_LIST) <br>
 PRC-05 - [promovendo e voltando um ambiente (RPO)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/ROxpzYqgOD?source=CLASS_MODULES_LIST) <br>
 PRC-06 - [Executando queries no Banco de Dados](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/kOXBzgR5eW?source=CLASS_MODULES_LIST) <br>
+PRC-06 - [HOW TO | GESTÃO DE USUÁRIOS NO T-CLOUD](https://www.youtube.com/watch?v=VAgu7juNdec) - OK <br>
+PRC-07 - [How To | Gerenciamento de usuários pelo administrador](https://www.youtube.com/watch?v=wthRWr5skXA) OK <br>
+PRC-08 - [HOW TO | CLONE DE AMBIENTES NO T-CLOUD](https://www.youtube.com/watch?v=gTUkRhsi-0c) - OK<br>
+PRC-09 - [HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) - OK <br>
+PRC-10 - [Curso - T-Cloud - Academy](https://academy.fluig.com/mod/pagetexto/view.php?id=1263&forceview=1) - OK <br>
