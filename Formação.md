@@ -20,8 +20,8 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 [HOW TO  T-CLOUD](https://www.youtube.com/watch?v=3ZwuJQ9WtN8&list=PLXa8l0dq5zRnu6Q9xS3KXWjb8rIor2NEq) - OK <br>
 [Curso - T-Cloud - Academy](https://academy.fluig.com/mod/pagetexto/view.php?id=1263&forceview=1) - OK <br>
 
-[Doc Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) <br>
-[Doc Portal T-Cloud](https://tdn.totvs.com/display/GCT/Portal+TCloud) <br>
+[Doc Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) - OK<br>
+[Doc Portal T-Cloud](https://tdn.totvs.com/display/GCT/Portal+TCloud) - ... <br>
 
 [Doc T-Cloud Protheus](https://tdn.totvs.com/display/GCT/TCloud+Protheus) <br>
 [Doc T-Cloud RM](https://tdn.totvs.com/display/GCT/TCloud+RM) <br>
