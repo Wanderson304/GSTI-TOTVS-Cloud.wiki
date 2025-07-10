@@ -29,8 +29,8 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 
 [[Doc mais atual]] - KCS
 
-[KCS - Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud)  - ... <br>
-[KCS - Base de conhecimento IaaS - Primeiros Passos](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6609210481047-CLOUD-IAAS-Primeiros-Passos) <br>
+[KCS - Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud)  - OK <br>
+[KCS - Base de conhecimento IaaS - Primeiros Passos](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6609210481047-CLOUD-IAAS-Primeiros-Passos) - ... <br>
 [KCS - T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
 [KCS - Formação Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes) <br>
 
