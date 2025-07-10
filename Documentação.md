@@ -17,5 +17,9 @@
 [Doc Base de conhecimento IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
 [Doc Base de conhecimento Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
 
+**Manuais**
+
+[IAAS - Manual T-Cloud IaaS - 2022](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6609028452247-CLOUD-IAAS-Manual-T-Cloud-IaaS) - [[TOP]] <br>
+
 
 
