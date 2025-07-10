@@ -5,3 +5,4 @@
 [Como criar balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
 [Liberar o acesso de saída à internet da máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770333076119-CLOUD-IAAS-Liberar-o-acesso-de-sa%C3%ADda-%C3%A0-internet-da-m%C3%A1quina-virtual-IaaS) <br>
 [Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
+[Criar Balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
