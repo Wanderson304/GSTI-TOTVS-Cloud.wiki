@@ -21,9 +21,9 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 [Curso - T-Cloud - Academy](https://academy.fluig.com/mod/pagetexto/view.php?id=1263&forceview=1) - OK <br>
 
 [Doc Portal Cloud](https://tdn.totvs.com/display/GCT/Portal+Cloud) - OK<br>
-[Doc Portal T-Cloud](https://tdn.totvs.com/display/GCT/Portal+TCloud) - ... <br>
+[Doc Portal T-Cloud](https://tdn.totvs.com/display/GCT/Portal+TCloud) - OK <br>
 
-[Doc T-Cloud Protheus](https://tdn.totvs.com/display/GCT/TCloud+Protheus) <br>
+[Doc T-Cloud Protheus](https://tdn.totvs.com/display/GCT/TCloud+Protheus) - ... <br>
 [Doc T-Cloud RM](https://tdn.totvs.com/display/GCT/TCloud+RM) <br>
 [Doc T-Cloud Outros serviços (Muito Importante)](https://tdn.totvs.com/display/GCT/Listas+de+arquivos) <br>
 
