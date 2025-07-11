@@ -8,5 +8,5 @@
 [Realizar um backup manual de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726235167639-CLOUD-IAAS-Realizar-um-backup-manual-de-m%C3%A1quina-virtual-IaaS) <br>
 [Realizar um backup manual de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726235167639-CLOUD-IAAS-Realizar-um-backup-manual-de-m%C3%A1quina-virtual-IaaS) <br>
 [Restaurar arquivos de máquina virtual IaaS (Cópia)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726311358231-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-C%C3%B3pia) <br>
-[CLOUD - IAAS - Restaurar arquivos de máquina virtual IaaS (Sobrescrita)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726395562519-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-Sobrescrita) <br>
+[Restaurar arquivos de máquina virtual IaaS (Sobrescrita)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726395562519-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-Sobrescrita) <br>
 [Restaurar arquivos de máquina virtual IaaS (Download)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6961570244631-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-Download) <br>
