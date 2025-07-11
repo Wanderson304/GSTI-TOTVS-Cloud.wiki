@@ -6,5 +6,9 @@
 
 **Importação**
 
+[Requisitos para importar uma máquina virtual no Totvs Cloud IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/13795362075415-CLOUD-IAAS-Requisitos-para-importar-uma-m%C3%A1quina-virtual-no-Totvs-Cloud-IaaS) <br>
+[Processo de importação de uma máquina virtual](https://centraldeatendimento.totvs.com/hc/pt-br/articles/14105048521623-CLOUD-IAAS-Processo-de-importa%C3%A7%C3%A3o-de-uma-m%C3%A1quina-virtual) <br>
+
+[Importar máquina virtual no Totvs Cloud IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/14105151021719-CLOUD-IAAS-Importar-m%C3%A1quina-virtual-no-Totvs-Cloud-IaaS) <br>
 [Exportar template OVF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/14105057895959-CLOUD-IAAS-Exportar-template-OVF) <br>
 [Enviar arquivo OVF](https://centraldeatendimento.totvs.com/hc/pt-br/articles/13793781267223-CLOUD-IAAS-Enviar-arquivo-OVF) <br>
