@@ -1,6 +1,10 @@
 **Redes**
 
-[[T-CLOUD - CENTRAL DE SEGURANÇA] - Regras de Firewall de Entrada](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) <br>
+[T-CLOUD - CENTRAL DE SEGURANÇA - Regras de Firewall de Entrada](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) <br>
+[Adicionar IP Público ao ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726709709079-CLOUD-IAAS-Adicionar-IP-P%C3%BAblico-ao-ambiente-IaaS) <br>
+[Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
+[Criar regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770681282327-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
+
 [Conectividade no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6759945881495-CLOUD-IAAS-Conectividade-no-ambiente-IaaS) <br>
 [Como criar balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
 [Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
