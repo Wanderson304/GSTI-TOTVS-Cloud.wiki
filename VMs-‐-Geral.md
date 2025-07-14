@@ -4,6 +4,10 @@
 [Flavor de VM](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6626975790103-CLOUD-IAAS-Flavor-de-VM) <br>
 [Upgrade de Flavor (vCPU e Memória) de VM IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6110584303127-CLOUD-IAAS-Upgrade-de-Flavor-vCPU-e-Mem%C3%B3ria-de-VM-IaaS) <br>
 
+**Discos**
+
+[Gerenciamento dos discos de máquina virtual](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6761653967639-CLOUD-IAAS-Gerenciamento-dos-discos-de-m%C3%A1quina-virtual) <br>
+
 **Importação**
 
 [Requisitos para importar uma máquina virtual no Totvs Cloud IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/13795362075415-CLOUD-IAAS-Requisitos-para-importar-uma-m%C3%A1quina-virtual-no-Totvs-Cloud-IaaS) <br>
