@@ -17,3 +17,12 @@
 [Liberar comunicação entre as máquinas virtuais de redes distintas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726637235479-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-de-redes-distintas) <br>
 [Liberar o acesso externo de uma aplicação IaaS para a Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770471279639-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-a-Internet) <br>
 [Liberar o acesso externo de uma aplicação IaaS para uma origem restrita](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726546171543-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-uma-origem-restrita) - [[TOP]] <br>
+
+**Upload e Download**
+
+[Criar SFTP (OpenSSH) em sistema operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6772299489559-CLOUD-IAAS-Criar-SFTP-OpenSSH-em-sistema-operacional-Windows) <br>
+[Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
+
+[Configurar um SFTP no Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7092521586071-CLOUD-IAAS-Configurar-um-SFTP-no-Linux) <br>
+[Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
+
