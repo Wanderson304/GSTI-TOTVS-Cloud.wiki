@@ -12,6 +12,6 @@ Associado a [VMs ‐ Geral](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wik
 
 **Discos**
 
-[????]() <br>
-[????]() <br>
+[Configurar disco de dados no Sistema Operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19851617180695-CLOUD-IAAS-Configurar-disco-de-dados-no-Sistema-Operacional-Windows) <br>
+[Estender a volumetria do disco no Sistema Operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19979743460247-CLOUD-IAAS-Estender-a-volumetria-do-disco-no-Sistema-Operacional-Windows) <br>
 [????]() <br>
