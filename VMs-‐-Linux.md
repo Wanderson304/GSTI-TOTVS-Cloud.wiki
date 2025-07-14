@@ -8,7 +8,7 @@ Associado a [VMs ‐ Windows](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/w
 
 **Redes**
 
-[????]() <br>
+[Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
 [????]() <br>
 [????]() <br>
 
