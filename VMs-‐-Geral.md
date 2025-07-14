@@ -11,7 +11,7 @@ Associado a [VMs - Linux](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/
 
 [Gerenciamento dos discos de máquina virtual](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6761653967639-CLOUD-IAAS-Gerenciamento-dos-discos-de-m%C3%A1quina-virtual) <br>
 [Criar novo disco de dados de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6725707524503-CLOUD-IAAS-Criar-disco-de-dados-de-m%C3%A1quina-virtual-IaaS) <br>
-[Aumentar volumetria/Aumentar os GBs de disco de dados de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6725816605847-CLOUD-IAAS-Aumentar-volumetria-de-disco-de-dados-de-m%C3%A1quina-virtual-IaaS) <br>
+[Ajustar/Alterar o tamanho de disco de dados de uma VMs no modelo IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6725816605847-CLOUD-IAAS-Aumentar-volumetria-de-disco-de-dados-de-m%C3%A1quina-virtual-IaaS) <br>
 
 **Importação**
 
