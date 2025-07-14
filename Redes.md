@@ -3,11 +3,12 @@
 [[T-CLOUD - CENTRAL DE SEGURANÇA] - Regras de Firewall de Entrada](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) <br>
 [Conectividade no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6759945881495-CLOUD-IAAS-Conectividade-no-ambiente-IaaS) <br>
 [Como criar balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
-[Liberar o acesso de saída à internet da máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770333076119-CLOUD-IAAS-Liberar-o-acesso-de-sa%C3%ADda-%C3%A0-internet-da-m%C3%A1quina-virtual-IaaS) <br>
 [Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
 [Criar Balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
 [Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
 [Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
+
+[Liberar o acesso de saída à internet da máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770333076119-CLOUD-IAAS-Liberar-o-acesso-de-sa%C3%ADda-%C3%A0-internet-da-m%C3%A1quina-virtual-IaaS) <br>
 [Liberar comunicação entre as máquinas virtuais da mesma rede](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726611780119-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-da-mesma-rede) <br>
 [Liberar comunicação entre as máquinas virtuais de redes distintas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726637235479-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-de-redes-distintas) <br>
 [Liberar o acesso externo de uma aplicação IaaS para a Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770471279639-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-a-Internet) <br>
