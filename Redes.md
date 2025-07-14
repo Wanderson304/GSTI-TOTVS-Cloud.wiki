@@ -1,5 +1,7 @@
 **Redes**
 
+Associado a [VMs Windows / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/VMs-%E2%80%90-Windows) <br>
+
 [T-CLOUD - CENTRAL DE SEGURANÇA - Regras de Firewall de Entrada](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) <br>
 [Adicionar IP Público ao ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726709709079-CLOUD-IAAS-Adicionar-IP-P%C3%BAblico-ao-ambiente-IaaS) <br>
 [Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
