@@ -7,7 +7,7 @@ Associado a [VMs ‐ Linux](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wik
 
 **Redes**
 
-[????]() <br>
+[Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
 [????]() <br>
 [????]() <br>
 
