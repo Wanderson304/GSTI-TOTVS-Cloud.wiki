@@ -8,6 +8,11 @@ Associado a [VMs - Linux](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/
 [Upgrade de Flavor (vCPU e Memória) de VM IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6110584303127-CLOUD-IAAS-Upgrade-de-Flavor-vCPU-e-Mem%C3%B3ria-de-VM-IaaS) <br>
 [Acessando remoto - máquina virtual IaaS através do TCloud Remote](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) <br>
 
+**Redes**
+
+[???]() <br>
+[???]() <br>
+
 **Discos**
 
 [Gerenciamento dos discos de máquina virtual](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6761653967639-CLOUD-IAAS-Gerenciamento-dos-discos-de-m%C3%A1quina-virtual) <br>
