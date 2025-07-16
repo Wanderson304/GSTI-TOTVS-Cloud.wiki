@@ -10,3 +10,4 @@
 [Restaurar arquivos de máquina virtual IaaS (Cópia)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726311358231-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-C%C3%B3pia) <br>
 [Restaurar arquivos de máquina virtual IaaS (Sobrescrita)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726395562519-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-Sobrescrita) <br>
 [Restaurar arquivos de máquina virtual IaaS (Download)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6961570244631-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-Download) <br>
+[Backup de máquina virtual com banco de dados Oracle](https://centraldeatendimento.totvs.com/hc/pt-br/articles/22850522461591-CLOUD-IAAS-Backup-de-m%C3%A1quina-virtual-com-banco-de-dados-Oracle) <br>
