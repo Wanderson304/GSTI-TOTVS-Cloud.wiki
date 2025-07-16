@@ -1,6 +1,6 @@
 **Banco de dados**
 
-???
+[Backup de máquina virtual com banco de dados Oracle](https://centraldeatendimento.totvs.com/hc/pt-br/articles/22850522461591-CLOUD-IAAS-Backup-de-m%C3%A1quina-virtual-com-banco-de-dados-Oracle) <br>
 
 **SQL Server**
 
