@@ -7,6 +7,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Adicionar IP Público ao ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726709709079-CLOUD-IAAS-Adicionar-IP-P%C3%BAblico-ao-ambiente-IaaS) <br>
 [Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
 [Criar regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770681282327-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
+[Excluir regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6853135308951-CLOUD-IAAS-Excluir-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 
 [Conectividade no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6759945881495-CLOUD-IAAS-Conectividade-no-ambiente-IaaS) <br>
 [Como criar balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
