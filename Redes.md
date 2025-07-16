@@ -10,7 +10,6 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 
 [Conectividade no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6759945881495-CLOUD-IAAS-Conectividade-no-ambiente-IaaS) <br>
 [Como criar balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
-[Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
 [Criar Balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
 [Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
 [Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
@@ -20,6 +19,18 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Liberar comunicação entre as máquinas virtuais de redes distintas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726637235479-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-de-redes-distintas) <br>
 [Liberar o acesso externo de uma aplicação IaaS para a Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770471279639-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-a-Internet) - [[TOP]] <br>
 [Liberar o acesso externo de uma aplicação IaaS para uma origem restrita](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726546171543-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-uma-origem-restrita) - [[TOP]] <br>
+
+**VPN**
+
+[Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
+[Criar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17174842758935-CLOUD-IAAS-Criar-Perfil-de-Rotas-de-VPN) <br>
+[Excluir Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17412589021335-CLOUD-IAAS-Excluir-Perfil-de-Rotas-de-VPN) <br>
+[Editar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17299989224855-CLOUD-IAAS-Editar-Perfil-de-Rotas-de-VPN) <br>
+
+[]() <br>
+[]() <br>
+[]() <br>
+[]() <br>
 
 **Upload e Download**
 
