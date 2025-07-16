@@ -6,7 +6,6 @@ Associado a [Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes)
 
 [Gerenciamento de VM (Maquina Virtual)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6759963330839-CLOUD-IAAS-Gerenciamento-de-VM-Maquina-Virtual) <br>
 
-
 **Redes**
 
 [Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
@@ -17,3 +16,7 @@ Associado a [Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes)
 
 [Configurar disco de dados no Sistema Operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19853387734679-CLOUD-IAAS-Configurar-disco-de-dados-no-Sistema-Operacional-Linux) <br>
 [Estender volumetria de disco no Sistema Operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19975219985175-CLOUD-IAAS-Estender-volumetria-de-disco-no-Sistema-Operacional-Linux) <br>
+
+**Atualização**
+
+[]() <br>
