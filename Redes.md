@@ -29,8 +29,8 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Criar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17174842758935-CLOUD-IAAS-Criar-Perfil-de-Rotas-de-VPN) <br>
 [Excluir Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17412589021335-CLOUD-IAAS-Excluir-Perfil-de-Rotas-de-VPN) <br>
 [Editar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17299989224855-CLOUD-IAAS-Editar-Perfil-de-Rotas-de-VPN) <br>
-[Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
 
+[Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
 [Criar regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6849246978455-CLOUD-IAAS-Criar-regra-de-acesso-externo-SNAT) <br>
 [Excluir regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6851945039639-CLOUD-IAAS-Excluir-regra-de-acesso-externo-SNAT) <br>
 [Criar regra de acesso externo UNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6807840293015-CLOUD-IAAS-Criar-regra-de-acesso-externo-UNAT) <br>
