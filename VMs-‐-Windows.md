@@ -16,3 +16,7 @@ Associado a [Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes)
 
 [Configurar disco de dados no Sistema Operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19851617180695-CLOUD-IAAS-Configurar-disco-de-dados-no-Sistema-Operacional-Windows) <br>
 [Estender a volumetria do disco no Sistema Operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19979743460247-CLOUD-IAAS-Estender-a-volumetria-do-disco-no-Sistema-Operacional-Windows) <br>
+
+**Atualização**
+
+[Atualizar sistema operacional Windows de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/19977431092375-CLOUD-IAAS-Atualizar-sistema-operacional-Windows-de-m%C3%A1quina-virtual-IaaS) <br>
