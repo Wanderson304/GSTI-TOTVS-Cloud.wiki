@@ -3,6 +3,7 @@
 [Gerenciar Backup - T-Cloud](https://tdn.totvs.com/display/GCT/Gerenciar+Backup) - [[Antigo]] <br>
 [Funcionamento do backup no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6745105789463-CLOUD-IAAS-Funcionamento-do-backup-no-ambiente-IaaS) - [[BASE]] <br>
 [Políticas de Backup](https://centraldeatendimento.totvs.com/hc/pt-br/articles/15689607620375-CLOUD-IAAS-Pol%C3%ADticas-de-Backup) <br>
+[Como utilizar o backup como serviço?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/15688984096151-CLOUD-IAAS-Como-utilizar-o-backup-como-servi%C3%A7o) <br>
 [Alterar a política de Backup](https://centraldeatendimento.totvs.com/hc/pt-br/articles/15689490742167-CLOUD-IAAS-Alterar-a-pol%C3%ADtica-de-Backup) <br>
 
 [Realizar um backup manual de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726235167639-CLOUD-IAAS-Realizar-um-backup-manual-de-m%C3%A1quina-virtual-IaaS) <br>
