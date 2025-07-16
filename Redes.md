@@ -27,11 +27,6 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Excluir Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17412589021335-CLOUD-IAAS-Excluir-Perfil-de-Rotas-de-VPN) <br>
 [Editar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17299989224855-CLOUD-IAAS-Editar-Perfil-de-Rotas-de-VPN) <br>
 
-[]() <br>
-[]() <br>
-[]() <br>
-[]() <br>
-
 **Upload e Download**
 
 [Criar SFTP (OpenSSH) em sistema operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6772299489559-CLOUD-IAAS-Criar-SFTP-OpenSSH-em-sistema-operacional-Windows) <br>
