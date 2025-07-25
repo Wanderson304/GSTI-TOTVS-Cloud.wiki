@@ -1,5 +1,6 @@
 **Redes**
 
+Associado a [VMs Geral](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/VMs-%E2%80%90-Geral) <br>
 Associado a [VMs Windows / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/VMs-%E2%80%90-Windows) <br>
 Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/VMs-%E2%80%90-Linux) <br>
 
