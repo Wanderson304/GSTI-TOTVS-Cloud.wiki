@@ -40,6 +40,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 
 **Upload e Download**
 
+[Upload e Download de dados no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6760074057879-CLOUD-IAAS-Upload-e-Download-de-dados-no-ambiente-IaaS) <br>
 [Transferir arquivos para a VM IaaS no TCloud Remote](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6986708030231-CLOUD-IAAS-Transferir-arquivos-para-a-VM-IaaS-no-TCloud-Remote) <br>
 
 [Criar SFTP (OpenSSH) em sistema operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6772299489559-CLOUD-IAAS-Criar-SFTP-OpenSSH-em-sistema-operacional-Windows) <br>
