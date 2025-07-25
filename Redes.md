@@ -7,6 +7,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [T-CLOUD - CENTRAL DE SEGURANÇA - Regras de Firewall de Entrada](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) <br>
 [Adicionar IP Público ao ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726709709079-CLOUD-IAAS-Adicionar-IP-P%C3%BAblico-ao-ambiente-IaaS) <br>
 [Upgrade de Banda de Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/9012840274967-CLOUD-IAAS-Upgrade-de-Banda-de-Internet) <br>
+[Alterar a rede de VM no IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7085708564247-CLOUD-IAAS-Alterar-a-rede-de-VM-no-IaaS) <br>
 
 [Criar regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770681282327-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 [Excluir regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6853135308951-CLOUD-IAAS-Excluir-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
