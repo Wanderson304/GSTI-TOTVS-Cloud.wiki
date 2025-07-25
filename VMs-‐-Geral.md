@@ -12,7 +12,7 @@ Associado a [Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes)
 
 **Redes**
 
-[???]() <br>
+[Alterar a rede de VM no IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7085708564247-CLOUD-IAAS-Alterar-a-rede-de-VM-no-IaaS) <br>
 [???]() <br>
 
 **Discos**
