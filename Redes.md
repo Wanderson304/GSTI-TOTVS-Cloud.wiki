@@ -40,10 +40,12 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 
 **Upload e Download**
 
+[Transferir arquivos para a VM IaaS no TCloud Remote](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6986708030231-CLOUD-IAAS-Transferir-arquivos-para-a-VM-IaaS-no-TCloud-Remote) <br>
+
 [Criar SFTP (OpenSSH) em sistema operacional Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6772299489559-CLOUD-IAAS-Criar-SFTP-OpenSSH-em-sistema-operacional-Windows) <br>
 [Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
 
 [Configurar um SFTP no Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7092521586071-CLOUD-IAAS-Configurar-um-SFTP-no-Linux) <br>
 [Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
-[Transferir arquivos para a VM IaaS no TCloud Remote](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6986708030231-CLOUD-IAAS-Transferir-arquivos-para-a-VM-IaaS-no-TCloud-Remote) <br>
+
 
