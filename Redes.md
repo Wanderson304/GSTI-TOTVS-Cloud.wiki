@@ -22,6 +22,8 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Liberar o acesso externo de uma aplicação IaaS para a Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770471279639-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-a-Internet) - [[TOP]] <br>
 [Liberar o acesso externo de uma aplicação IaaS para uma origem restrita](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726546171543-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-uma-origem-restrita) - [[TOP]] <br>
 
+**Política de Segurança**
+
 [Criar regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770681282327-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 [Excluir regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6853135308951-CLOUD-IAAS-Excluir-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 [Criar regra de acesso interno de saída (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6856874530967-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-sa%C3%ADda-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
@@ -33,8 +35,6 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Criar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17174842758935-CLOUD-IAAS-Criar-Perfil-de-Rotas-de-VPN) <br>
 [Excluir Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17412589021335-CLOUD-IAAS-Excluir-Perfil-de-Rotas-de-VPN) <br>
 [Editar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17299989224855-CLOUD-IAAS-Editar-Perfil-de-Rotas-de-VPN) <br>
-
-**Política de Segurança**
 
 [Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
 [Excluir regra de acesso externo DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727047939863-CLOUD-IAAS-Excluir-regra-de-acesso-externo-DNAT) <br>
