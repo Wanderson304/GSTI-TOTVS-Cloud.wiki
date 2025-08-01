@@ -4,10 +4,11 @@
 [Funcionamento do backup no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6745105789463-CLOUD-IAAS-Funcionamento-do-backup-no-ambiente-IaaS) - [[BASE]] <br>
 [Políticas de Backup](https://centraldeatendimento.totvs.com/hc/pt-br/articles/15689607620375-CLOUD-IAAS-Pol%C3%ADticas-de-Backup) <br>
 [Como utilizar o backup como serviço?](https://centraldeatendimento.totvs.com/hc/pt-br/articles/15688984096151-CLOUD-IAAS-Como-utilizar-o-backup-como-servi%C3%A7o) <br>
+[Incluir máquina virtual no backup](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726222002967-CLOUD-IAAS-Incluir-m%C3%A1quina-virtual-no-backup) <br>
 [Alterar a política de Backup](https://centraldeatendimento.totvs.com/hc/pt-br/articles/15689490742167-CLOUD-IAAS-Alterar-a-pol%C3%ADtica-de-Backup) <br>
 
 [Realizar um backup manual de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726235167639-CLOUD-IAAS-Realizar-um-backup-manual-de-m%C3%A1quina-virtual-IaaS) <br>
-[Realizar um backup manual de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726235167639-CLOUD-IAAS-Realizar-um-backup-manual-de-m%C3%A1quina-virtual-IaaS) <br>
+[Realizar configurar Backup automático máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726222002967-CLOUD-IAAS-Incluir-m%C3%A1quina-virtual-no-backup) - Obs: Requer contratação do serviço. <br>
 
 [Restaurar snapshot de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6961648398231-CLOUD-IAAS-Restaurar-snapshot-de-m%C3%A1quina-virtual-IaaS) <br>
 [Restaurar arquivos de máquina virtual IaaS (Cópia)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726311358231-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-C%C3%B3pia) <br>
