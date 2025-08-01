@@ -24,6 +24,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 
 [Criar regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770681282327-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 [Excluir regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6853135308951-CLOUD-IAAS-Excluir-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
+[Criar regra de acesso interno de saída (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6856874530967-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-sa%C3%ADda-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 [Excluir regra de acesso interno de saída (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6852499627287-CLOUD-IAAS-Excluir-regra-de-acesso-interno-de-sa%C3%ADda-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 
 [Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
