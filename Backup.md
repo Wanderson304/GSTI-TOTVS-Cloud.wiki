@@ -10,6 +10,7 @@
 [Realizar um backup manual de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726235167639-CLOUD-IAAS-Realizar-um-backup-manual-de-m%C3%A1quina-virtual-IaaS) <br>
 [Realizar configurar Backup automático máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726222002967-CLOUD-IAAS-Incluir-m%C3%A1quina-virtual-no-backup) - Obs: Requer contratação do serviço. <br>
 [Realizar um Backup de máquina virtual com banco de dados Oracle](https://centraldeatendimento.totvs.com/hc/pt-br/articles/22850522461591-CLOUD-IAAS-Backup-de-m%C3%A1quina-virtual-com-banco-de-dados-Oracle) <br>
+[Realizar/Consultar se a VM IaaS está registrada no backup](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726419967255-CLOUD-IAAS-Consultar-se-a-VM-IaaS-est%C3%A1-registrada-no-backup) <br>
 
 [Restaurar snapshot de máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6961648398231-CLOUD-IAAS-Restaurar-snapshot-de-m%C3%A1quina-virtual-IaaS) <br>
 [Restaurar arquivos de máquina virtual IaaS (Cópia)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726311358231-CLOUD-IAAS-Restaurar-arquivos-de-m%C3%A1quina-virtual-IaaS-C%C3%B3pia) <br>
