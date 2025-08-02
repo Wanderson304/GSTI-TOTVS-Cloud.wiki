@@ -38,7 +38,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 
 [Criar regra de acesso externo de entrada DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727051512855-CLOUD-IAAS-Criar-regra-de-acesso-externo-de-entrada-DNAT) <br>
 [Excluir regra de acesso externo DNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6727047939863-CLOUD-IAAS-Excluir-regra-de-acesso-externo-DNAT) <br>
-[Criar regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6849246978455-CLOUD-IAAS-Criar-regra-de-acesso-externo-SNAT) <br>
+[Criar regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6849246978455-CLOUD-IAAS-Criar-regra-de-acesso-externo-SNAT) - [[Liberação de internet para VM ou VMs]] <br>
 [Excluir regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6851945039639-CLOUD-IAAS-Excluir-regra-de-acesso-externo-SNAT) <br>
 [Criar regra de acesso externo UNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6807840293015-CLOUD-IAAS-Criar-regra-de-acesso-externo-UNAT) <br>
 
