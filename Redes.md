@@ -29,7 +29,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Criar regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770681282327-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 [Excluir regra de acesso interno de entrada (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6853135308951-CLOUD-IAAS-Excluir-regra-de-acesso-interno-de-entrada-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
 
-**VPN**
+**VPN e Conectividade**
 
 [Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
 [Criar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17174842758935-CLOUD-IAAS-Criar-Perfil-de-Rotas-de-VPN) <br>
