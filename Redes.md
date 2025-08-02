@@ -16,12 +16,6 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
 [Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
 
-[Liberar o acesso de saída à internet da máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770333076119-CLOUD-IAAS-Liberar-o-acesso-de-sa%C3%ADda-%C3%A0-internet-da-m%C3%A1quina-virtual-IaaS) - [[TOP]] <br>
-[Liberar comunicação entre as máquinas virtuais da mesma rede](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726611780119-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-da-mesma-rede) <br>
-[Liberar comunicação entre as máquinas virtuais de redes distintas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726637235479-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-de-redes-distintas) <br>
-[Liberar o acesso externo de uma aplicação IaaS para a Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770471279639-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-a-Internet) - [[TOP]] <br>
-[Liberar o acesso externo de uma aplicação IaaS para uma origem restrita](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726546171543-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-uma-origem-restrita) - [[TOP]] <br>
-
 **Política de Segurança**
 
 [Criar regra de acesso interno de saída (Política de Segurança)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6856874530967-CLOUD-IAAS-Criar-regra-de-acesso-interno-de-sa%C3%ADda-Pol%C3%ADtica-de-Seguran%C3%A7a) <br>
@@ -41,6 +35,12 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Criar regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6849246978455-CLOUD-IAAS-Criar-regra-de-acesso-externo-SNAT) - [[Liberação acesso a internet para uma VM ou mais]] <br>
 [Excluir regra de acesso externo SNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6851945039639-CLOUD-IAAS-Excluir-regra-de-acesso-externo-SNAT) <br>
 [Criar regra de acesso externo UNAT](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6807840293015-CLOUD-IAAS-Criar-regra-de-acesso-externo-UNAT) <br>
+
+[Liberar o acesso de saída à internet da máquina virtual IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770333076119-CLOUD-IAAS-Liberar-o-acesso-de-sa%C3%ADda-%C3%A0-internet-da-m%C3%A1quina-virtual-IaaS) - [[TOP]] <br>
+[Liberar comunicação entre as máquinas virtuais da mesma rede](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726611780119-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-da-mesma-rede) <br>
+[Liberar comunicação entre as máquinas virtuais de redes distintas](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726637235479-CLOUD-IAAS-Liberar-comunica%C3%A7%C3%A3o-entre-as-m%C3%A1quinas-virtuais-de-redes-distintas) <br>
+[Liberar o acesso externo de uma aplicação IaaS para a Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6770471279639-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-a-Internet) - [[TOP]] <br>
+[Liberar o acesso externo de uma aplicação IaaS para uma origem restrita](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6726546171543-CLOUD-IAAS-Liberar-o-acesso-externo-de-uma-aplica%C3%A7%C3%A3o-IaaS-para-uma-origem-restrita) - [[TOP]] <br>
 
 **Upload e Download**
 
