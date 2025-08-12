@@ -1,5 +1,6 @@
 **Troubleshooting**
 
+[Acessar logs em tempo real (TCLOUD)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4408785312919-CLOUD-MP-Logs-em-tempo-real-TCLOUD) <br>
 [Acessando os logs do sistema (console.log)](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/EOg6qgNV76?source=CLASS_MODULES_LIST) <br>
 [Acessar e Analisar console.log](https://unit.edusense.app/#/player/1579?lesson_id=6768) <br>
 [Consultando ações executadas](https://hotmart.com/pt-BR/club/tipremium/products/360498/content/gOpdjRvVOJ?source=CLASS_MODULES_LIST) <br>
