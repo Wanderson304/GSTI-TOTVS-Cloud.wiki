@@ -6,3 +6,4 @@
 [Latência de Rede: Orientações e Valores Ideais para Conexão ao Protheus Cloud ( Tcloud )](https://centraldeatendimento.totvs.com/hc/pt-br/articles/32717210432407-CLOUD-MP-Lat%C3%AAncia-de-Rede-Orienta%C3%A7%C3%B5es-e-Valores-Ideais-para-Conex%C3%A3o-ao-Protheus-Cloud-Tcloud) - [[TOP]] <br>
 [Limpeza de Arquivos Temporários](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4408131014423-CLOUD-MP-Limpeza-de-Arquivos-Tempor%C3%A1rios) <br>
 [Limpeza de arquivos TSK](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024938973-CLOUD-MP-Limpeza-de-arquivos-TSK) <br>
+[REINICIAR LICENSE SERVER](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4409356793623-CLOUD-MP-REINICIAR-LICENSE-SERVER) <br>
