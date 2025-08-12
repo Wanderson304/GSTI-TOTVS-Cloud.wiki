@@ -1,6 +1,7 @@
 **Gerenciar**
 
 [Gerenciar ambiente](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024689434-CLOUD-MP-Gerenciar-ambiente) <br>
+[Obter Senha para primeiro acesso ao Protheus Tcloud](https://centraldeatendimento.totvs.com/hc/pt-br/articles/27176763880471-CLOUD-MP-Senha-para-primeiro-acesso-ao-Protheus-Tcloud) - [[top]]
 [Acesso Monitor License Server](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4408548678935-CLOUD-MP-Acesso-Monitor-License-Server) <br>
 [Renovação manual de licenças](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6046315967127-Cloud-MP-Renova%C3%A7%C3%A3o-manual-de-licen%C3%A7as) <br>
 
