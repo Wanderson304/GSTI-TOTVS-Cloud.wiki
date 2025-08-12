@@ -4,3 +4,7 @@
 [Cloud - Linha T-Cloud - Migração de dados entre Edges](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10965045682327-Cloud-Linha-T-Cloud-Migra%C3%A7%C3%A3o-de-dados-entre-Edges) <br>
 [Cloud - Linha T-Cloud - Migrador](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10965227521815-Cloud-Linha-T-Cloud-Migrador) <br>
 [Composição do arquivo compactado (Banco de dados)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10861216145943-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-Banco-de-dados) <br>
+
+**Migração de banco**
+
+[[MIGRADOR] ESPECIFICAÇÃO TÉCNICA MIGRADOR ORACLE (META 2022/2)](https://tdn.totvs.com/pages/viewpage.action?pageId=709412004)
