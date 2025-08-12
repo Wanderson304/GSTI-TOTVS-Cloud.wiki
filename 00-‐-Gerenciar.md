@@ -7,3 +7,4 @@
 [Limpeza de Arquivos Temporários](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4408131014423-CLOUD-MP-Limpeza-de-Arquivos-Tempor%C3%A1rios) <br>
 [Limpeza de arquivos TSK](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024938973-CLOUD-MP-Limpeza-de-arquivos-TSK) <br>
 [REINICIAR LICENSE SERVER](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4409356793623-CLOUD-MP-REINICIAR-LICENSE-SERVER) <br>
+[Reiniciar serviços](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024683034-CLOUD-MP-Reiniciar-servi%C3%A7os) - [[TOP]]
