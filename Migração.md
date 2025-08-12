@@ -7,6 +7,8 @@
 [Composição do arquivo compactado (Banco de dados)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10861216145943-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-Banco-de-dados) <br>
 [Composição do arquivo compactado bin.zip](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10860260486551-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-bin-zip) <br>
 [Composição do arquivo compactado ini.zip](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10860893440023-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-ini-zip) <br>
+[Composição do arquivo compactado protheus_data.zip](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10861154808343-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-protheus-data-zip) <br>
+[Composição do arquivo compactado rpo.zip](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10860527355287-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-rpo-zip) <br>
 
 **Migração de banco**
 
