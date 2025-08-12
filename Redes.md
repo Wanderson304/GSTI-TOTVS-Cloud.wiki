@@ -9,12 +9,12 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 [Upgrade de Banda de Internet](https://centraldeatendimento.totvs.com/hc/pt-br/articles/9012840274967-CLOUD-IAAS-Upgrade-de-Banda-de-Internet) <br>
 [Alterar a rede de VM no IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7085708564247-CLOUD-IAAS-Alterar-a-rede-de-VM-no-IaaS) <br>
 
-
 [Conectividade no ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6759945881495-CLOUD-IAAS-Conectividade-no-ambiente-IaaS) <br>
 [Como criar balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
 [Criar Balanceador de Carga](https://centraldeatendimento.totvs.com/hc/pt-br/articles/7084550726807-CLOUD-IAAS-Criar-Balanceador-de-Carga) <br>
 [Criar acesso externo RDP para máquina virtual Windows](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6654002596119-CLOUD-IAAS-Criar-acesso-externo-RDP-para-m%C3%A1quina-virtual-Windows) <br>
 [Criar acesso externo SSH para VM com sistema operacional Linux](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6683081886615-CLOUD-IAAS-Criar-acesso-externo-SSH-para-VM-com-sistema-operacional-Linux) <br>
+[Latência de Rede: Orientações e Valores Ideais para Conexão ao Protheus Cloud ( Tcloud )](https://centraldeatendimento.totvs.com/hc/pt-br/articles/32717210432407-CLOUD-MP-Lat%C3%AAncia-de-Rede-Orienta%C3%A7%C3%B5es-e-Valores-Ideais-para-Conex%C3%A3o-ao-Protheus-Cloud-Tcloud) - [[TOP]] <br>
 
 **Política de Segurança**
 
