@@ -34,7 +34,7 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 [KCS - T-Cloud Base de conhecimento Linhas IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) - Pg. 3 /  Criar regra de acesso interno de entrada (Política de Segurança) <br>
 [KCS - Formação Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes) <br>
 
-[KCS - Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) - Pg. 1 / Configurar o Agent do Schedule <br>
+[KCS - Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) - Pg. 1 / Promover RPO <br>
 [KCS - TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26619164451991-CLOUD-TAF-A%C3%A7%C3%A3o-Agendada-Janela-de-Manuten%C3%A7%C3%A3o-TCLOUD) <br>
 [KCS - Formação Migração](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Migra%C3%A7%C3%A3o) <br>
 [KCS - Linha RM](https://centraldeatendimento.totvs.com/hc/pt-br/articles/31481141293335-CLOUD-RM-Visualizar-TOTVS-ID) <br>
