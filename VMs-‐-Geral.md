@@ -10,7 +10,7 @@ Associado a [Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes)
 [Upgrade de Flavor (vCPU e Memória) de VM IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6110584303127-CLOUD-IAAS-Upgrade-de-Flavor-vCPU-e-Mem%C3%B3ria-de-VM-IaaS) <br>
 [Acessando remoto - máquina virtual IaaS através do TCloud Remote](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6764675245335-CLOUD-IAAS-Acessando-a-m%C3%A1quina-virtual-IaaS-atrav%C3%A9s-do-TCloud-Remote) - [[TOP]] <br>
 [Transferir arquivos para a VM IaaS no TCloud Remote](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6986708030231-CLOUD-IAAS-Transferir-arquivos-para-a-VM-IaaS-no-TCloud-Remote) <br>
-[Credenciais do SFTP](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024807814-CLOUD-MP-Credenciais-do-SFTP) <br>
+[Obter credenciais do SFTP](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024807814-CLOUD-MP-Credenciais-do-SFTP) <br>
 
 **Redes**
 
