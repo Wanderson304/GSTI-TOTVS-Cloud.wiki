@@ -16,7 +16,7 @@
 [Doc Base de conhecimento IaaS - Primeiros Passos](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6609210481047-CLOUD-IAAS-Primeiros-Passos) <br>
 [Doc Base de conhecimento IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
 [Doc Base de conhecimento Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) <br>
-[Doc Base de conhecimento TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/sections/26335640016791-TAF-TSS) <br>
+[Doc Base de conhecimento TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/sections/26335640016791-TAF-TSS) - [[DOMINAR]] <br>
 
 **Manuais**
 
