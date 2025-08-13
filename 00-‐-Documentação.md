@@ -11,7 +11,7 @@
 **Documentação - KCS** - [[Doc mais atual]]
 
 [Doc Base de conhecimento CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/categories/115001506247-TOTVS-Cloud) - [[Geral todos os produtos]] <br>
-[Doc Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) - [[TOP]] <br>
+[Doc Base de conhecimento T-CLoud](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004642233-TCloud) - [[Complemento]] <br>
 
 [Doc Base de conhecimento IaaS - Primeiros Passos](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6609210481047-CLOUD-IAAS-Primeiros-Passos) <br>
 [Doc Base de conhecimento IaaS (Técnico)](https://centraldeatendimento.totvs.com/hc/pt-br/sections/4675638123927-Linha-IaaS) <br>
