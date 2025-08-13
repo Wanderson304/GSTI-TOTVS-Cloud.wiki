@@ -25,6 +25,7 @@ Associado a [VMs Linux / Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud
 
 **VPN e Conectividade**
 
+[Serviços e portas ambiente TCloud](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360026471873-CLOUD-MP-Servi%C3%A7os-e-portas-ambiente-TCloud) - [[TOP]] <br>
 [Criar VPN para o ambiente IaaS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/6978918218263-CLOUD-IAAS-Criar-VPN-para-o-ambiente-IaaS) - [[TOP]] <br>
 [Criar Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17174842758935-CLOUD-IAAS-Criar-Perfil-de-Rotas-de-VPN) <br>
 [Excluir Perfil de Rotas de VPN](https://centraldeatendimento.totvs.com/hc/pt-br/articles/17412589021335-CLOUD-IAAS-Excluir-Perfil-de-Rotas-de-VPN) <br>
