@@ -15,3 +15,4 @@
 [REINICIAR LICENSE SERVER](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4409356793623-CLOUD-MP-REINICIAR-LICENSE-SERVER) <br>
 [Reiniciar serviços](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024683034-CLOUD-MP-Reiniciar-servi%C3%A7os) - [[TOP]]
 [Ativar modo MODO EXCLUSIVO no ambiente](https://www.youtube.com/watch?v=7VhMnvHyBXk) - [[TOP]] <br>
+[COMO PARAR SERVIÇOS E SUBIR SERVIÇOS](https://www.youtube.com/watch?v=ee8eRXItv5E) <br>
