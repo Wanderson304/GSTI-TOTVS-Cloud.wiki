@@ -35,7 +35,7 @@ Associado a [Totvs Protheus](https://github.com/Wanderson304/GSTI-TOTVS/wiki/1.0
 [KCS - Formação Redes](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Redes) <br>
 
 [KCS - Linha Protheus](https://centraldeatendimento.totvs.com/hc/pt-br/sections/360004677991-Linha-Protheus) - OK <br>
-[KCS - TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/articles/26619164451991-CLOUD-TAF-A%C3%A7%C3%A3o-Agendada-Janela-de-Manuten%C3%A7%C3%A3o-TCLOUD) - ..  <br>
+[KCS - TAF/TSS](https://centraldeatendimento.totvs.com/hc/pt-br/sections/26335640016791-TAF-TSS) - ..  <br>
 [KCS - Formação Migração](https://github.com/Wanderson304/GSTI-TOTVS-Cloud/wiki/Migra%C3%A7%C3%A3o) <br>
 [KCS - Linha RM](https://centraldeatendimento.totvs.com/hc/pt-br/articles/31481141293335-CLOUD-RM-Visualizar-TOTVS-ID) <br>
 [KCS - Linha Winthor](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10981591379607-Cloud-Linha-Winthor-Evento-Comercial-Migra%C3%A7%C3%A3o-de-bin%C3%A1rios) <br>
