@@ -17,3 +17,4 @@
 [Ativar modo MODO EXCLUSIVO no ambiente](https://www.youtube.com/watch?v=7VhMnvHyBXk) - [[TOP]] <br>
 [COMO PARAR SERVIÇOS E SUBIR SERVIÇOS](https://www.youtube.com/watch?v=ee8eRXItv5E) <br>
 [UPLOAD DE DICIONÁRIOS (TCLOUD)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/4421761689623-CLOUD-MP-UPLOAD-DE-DICION%C3%81RIOS-TCLOUD)  <br>
+[Atualização do arquivo printer via script em ambientes Tcloud](https://centraldeatendimento.totvs.com/hc/pt-br/articles/21225950480151-CLOUD-MP-Atualiza%C3%A7%C3%A3o-do-arquivo-printer-via-script-em-ambientes-Tcloud) <br>
