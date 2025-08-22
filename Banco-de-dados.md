@@ -4,6 +4,7 @@
 [Composição do arquivo compactado (Banco de dados)](https://centraldeatendimento.totvs.com/hc/pt-br/articles/10861216145943-CLOUD-MP-Composi%C3%A7%C3%A3o-do-arquivo-compactado-Banco-de-dados) <br>
 [Consulta SQL](https://centraldeatendimento.totvs.com/hc/pt-br/articles/360024880034-CLOUD-MP-Consulta-SQL) <br>
 [3.5 - REGRAS DE BACKUP - PROTHEUS](https://tdn.totvs.com/display/CLD/3.5+-+REGRAS+DE+BACKUP+-+PROTHEUS) <br>
+[CLOUD - PAAS - Execução de Script em Banco de Dados via T-Cloud](https://centraldeatendimento.totvs.com/hc/pt-br/articles/33780172680087-CLOUD-PAAS-Execu%C3%A7%C3%A3o-de-Script-em-Banco-de-Dados-via-T-Cloud) <br>
 
 **SQL Server**
 
